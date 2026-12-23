@@ -21,11 +21,11 @@
         "developerName": "Oliver Verity",
         "displayName": "UX Review",
         "logo": "./assets/icon.svg",
-        "longDescription": "Choose an app area and a quick, standard or comprehensive review. Get concise UX feedback, practical recommendations and a short note on any bugs simulated users encounter naturally. Requires browser and subagent access.",
+        "longDescription": "Choose an app area and a quick, standard or comprehensive review. Independent simulated users try realistic tasks in the browser. Get prioritised UX recommendations, bugs noticed and what worked well, with session notes kept separate. Requires browser and subagent access.",
         "shortDescription": "Test app journeys in a browser"
       }
     }
   },
   "name": "ux-review",
-  "version": "1.3.1"
+  "version": "1.4.0"
 }
