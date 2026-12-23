@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "oliververity123@icloud.com",
+    "name": "Oliver Verity"
+  },
+  "description": "Collect browser-based feedback from independent simulated users on a chosen app area.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Quick UX review of the current page",
+          "Standard UX review of the current app area",
+          "Comprehensive UX review of the current workflow"
+        ],
+        "developerName": "Oliver Verity",
+        "displayName": "UX Review",
+        "logo": "./assets/icon.svg",
+        "longDescription": "Choose an app area and a quick, standard or comprehensive review. Get concise UX feedback, practical recommendations and a short note on any bugs simulated users encounter naturally. Requires browser and subagent access.",
+        "shortDescription": "Test app journeys in a browser"
+      }
+    }
+  },
+  "name": "ux-review",
+  "version": "1.3.1"
+}

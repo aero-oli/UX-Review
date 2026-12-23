@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Review"
+  short_description: "Get focused feedback from simulated browser users"
+  default_prompt: "Use $ux-review for a standard review of the current app area."
